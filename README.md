@@ -1,3 +1,4 @@
+![alt text](https://github.com/Darda-dsh/Darda-dsh/blob/main/Darda/wallpaperbetter.jpg?raw=true)
 # 💫 About Me:
 Saya adalah seorang desainer dan developer yang menggabungkan presisi teknis dengan kedalaman konsep. Setiap proyek saya adalah eksplorasi antara bentuk visual dan makna, dari tema kosmik hingga sistem basis data. Saya percaya bahwa desain bukan hanya soal tampilan, tapi juga tentang cerita dan struktur yang mendasarinya.
 
