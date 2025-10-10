@@ -1,4 +1,4 @@
-![alt text](https://id.pinterest.com/pin/26599454045226873/?raw=true)
+![alt text](https://id.pinterest.com/pin/3377768466992274/?raw=true)
 # 💫 About Me:
 Saya adalah seorang desainer dan developer yang menggabungkan presisi teknis dengan kedalaman konsep. Setiap proyek saya adalah eksplorasi antara bentuk visual dan makna, dari tema kosmik hingga sistem basis data. Saya percaya bahwa desain bukan hanya soal tampilan, tapi juga tentang cerita dan struktur yang mendasarinya.
 
